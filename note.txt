@@ -1,0 +1,2 @@
+if you have multiple images of the same banana taken on different days, add a banana_id.
+When you split train/val/test, split by banana_id, not by image. Otherwise the model sees the same banana in both train and val = fake performance.

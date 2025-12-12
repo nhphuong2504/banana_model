@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# PyTorch / ML Models
+models/*.pth
+models/*.pt
+models/*.pkl
+*.pth
+*.pt
+*.pkl
+
+# Data files (large files - images)
+data/banana_images_jpg/
+data/**/*.jpg
+data/**/*.png
+data/**/*.jpeg
+# Temporary train/val split files
+data/*_train.csv
+data/*_val.csv
+
+# Evaluation and Results (generated files)
+evaluation_results/
+model_comparison/
+*.png
+*.jpg
+*.jpeg
+# CSV files (except important ones)
+*.csv
+!requirements.txt
+!data/banana_days_471_synced.csv
+!data/banana_days_471_synced_with_id.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Keep important files
+!requirements.txt
+!README.md
+!.gitignore
+
